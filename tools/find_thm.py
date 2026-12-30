@@ -16,7 +16,9 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEDGER = os.path.join(ROOT, "build", "verified_blocks.json")
+LEDGER_BUILD = os.path.join(ROOT, "build", "verified_blocks.json")
+LEDGER_DIST = os.path.join(ROOT, "dist", "verified_blocks.json")
+LEDGER = LEDGER_BUILD if os.path.isfile(LEDGER_BUILD) else LEDGER_DIST
 
 
 def main():
@@ -45,7 +47,7 @@ def main():
                     print(f"{bid} | {fqn} | {{{axs}}} | {flat[:160]}")
                     hits += 1
     else:
-        print("find_thm: missing build/verified_blocks.json (run lake exe dump_blocks)",
+        print("find_thm: missing build/verified_blocks.json and dist/verified_blocks.json",
               file=sys.stderr)
 
     for f in sorted(glob.glob(os.path.join(ROOT, "Qubiticks", "Core", "*.lean"))):

@@ -8,13 +8,18 @@ All notable releases of the Qubiticks formal corpus are documented here.
 ## v3.0.0 — 2026-12-30 (`⟨q(u(b(i(t|t)i)c)k)s⟩`)
 
 ### Ontological & Structural Upgrade
+- **Core Ontological Premise:** *"Reality is the interaction of Boolean-complexified spacetime quanta over unitary information channels."*
 - **Title Semantic Key:** Upgraded from `v1`/`v2`'s asymmetric `⟨qu(b(i(t|t)ick))⟩` (*it ← bit ← qubit | time → tick*) to `v3.0.0`'s symmetric nested pairing **`⟨q(u(b(i(t|t)i)c)k)s⟩`**:
-  - `⟨...⟩` — closed informational ledger / bracketed totality of the observable realm
-  - `q...s` — quantized states / pluralized elementary *qubiticks*
-  - `(u...k)` — unitary evolution paired with its kernel / knowledge tick
-  - `(b...c)` — binary / bitic basis paired with its complex/cyclotomic lift
-  - `(i...i)` — internal information self-reference across dual observers
-  - `(t|t)` — fundamental binary tick cut `(0|1)` separating successive causal registrations
+  - `⟨ ... ⟩` — The universe is complete.
+  - `q` — What reality resolves to is a quantum.
+  - `(u` — The laws are universal.
+  - `(b` — Information is a bit (`0` or `1`).
+  - `(i` — Real content in the universe: the "it".
+  - `(t|t)` — Now: the Present cut (`Λ_t | Υ_t`) at dead center, joining the "it" and the tick at time `t`.
+  - `i)` — Time carries an imaginary component (paired with real "it").
+  - `c)` — Causal transport has a finite Capacity (paired with "bit").
+  - `k)` — The tick completes at the unbounded top `K` (paired with "universal").
+  - `s` — Multiple valid solutions and multiple registered ticks (paired with "quantum").
 - **Pure 1-Bit Capacity in `A.2` (Zero Calibration):** Removed qubit-level assumptions from Stratum 0. `A.1`–`A.6` (`Axioms_Spec.lean`) carry zero measured floats and zero references to `qubit`, `Complex`, `Real`, `pi`, or `16`. The bridge from pure 1-bit capacity to the continuous/qubit tier proceeds through the constructive `log₂(m) ↔ trig(nπ)` incommensurability and projection-to-uncertainty bridge.
 - **Explicit Separation of `h_Q = 2 ln 3`:** `h_Q = 2 ln 3` enters strictly at **Stratum 1 (`D/T.QB.1.1`)**, cleanly separated from the zero-calibration Stratum-0 axioms `A.1`–`A.6`.
 - **Global Namespace Rename:** Renamed root Lean library and package identifiers from `Qubitick` to `Qubiticks` across the corpus, build configuration, verifiers, monograph, and tooling.

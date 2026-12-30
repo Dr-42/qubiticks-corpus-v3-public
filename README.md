@@ -35,16 +35,22 @@
 
 ## Core Ontological Premise & Title Semantic Key
 
-The corpus title **`⟨q(u(b(i(t|t)i)c)k)s⟩`** is not ornamental typography; it is the exact nested bracket grammar of the v3.0.0 ontology:
+> **Core Ontological Premise:** *"Reality is the interaction of Boolean-complexified spacetime quanta over unitary information channels."*
+
+The corpus title **`⟨q(u(b(i(t|t)i)c)k)s⟩`** is the exact nested bracket grammar of the v3.0.0 ontology:
 
 | Delimiter | Meaning |
 |---|---|
-| `⟨...⟩` | Closed informational ledger / bracketed totality of the observable realm |
-| `q...s` | Quantized states / pluralized elementary **qubiticks** spanning the discrete boundary |
-| `(u...k)` | Unitary evolution closed by the **k**ernel / **k**nowledge tick (reversible dynamics ↔ recorded step) |
-| `(b...c)` | **B**inary / **b**itic basis paired with its **c**omplex/cyclotomic lift (discrete capacity → continuous phase) |
-| `(i...i)` | **I**nformation / **i**nternal self-reference across dual observers (symmetric interior registration) |
-| `(t\|t)` | The fundamental **tick** cut — binary distinction `(0\|1)` separating successive causal registrations |
+| `⟨ ... ⟩` | The universe is complete. |
+| `q` | What reality resolves to is a quantum. |
+| `(u` | The laws are universal. |
+| `(b` | Information is a bit (`0` or `1`). |
+| `(i` | Real content in the universe: the "it". |
+| `(t\|t)` | Now: the Present cut (`Λ_t \| Υ_t`) at dead center, joining the "it" and the tick at time `t`. |
+| `i)` | Time carries an imaginary component (paired with real "it"). |
+| `c)` | Causal transport has a finite Capacity (paired with "bit"). |
+| `k)` | The tick completes at the unbounded top `K` (paired with "universal"). |
+| `s` | Multiple valid solutions and multiple registered ticks (paired with "quantum"). |
 
 **Ontological upgrade from v1/v2 to v3.0.0:**
 - **v1.0.0 / v2.0.0:** `⟨qu(b(i(t|t)ick))⟩` — asymmetric linear reading (*it ← bit ← qubit | time → tick*), taking Hilbert-space or qubit capacity directly as an axiom.
@@ -52,16 +58,21 @@ The corpus title **`⟨q(u(b(i(t|t)i)c)k)s⟩`** is not ornamental typography; i
 
 **Strict Axiom vs. Stratum-1 Separation:**
 - **Stratum 0 (`A.1`–`A.6`, `BT.*`):** Zero calibration, zero measured physical floats, zero `qubit`/`Complex`/`Real`/`pi`/`16` in `Axioms_Spec.lean`. Only the six canonical axioms (`A.1 Realm`, `A.2 Capacity`, `A.3 Registration`, `A.4 Counting`, `A.5 Completion`, `A.6 Realisation`).
-- **Stratum 1 (`QB.1`, `D/T.QB.1.1`):** The entropy/horizon constant `h_Q = 2 ln 3` enters **explicitly at Stratum 1** (`D/T.QB.1.1`), never in `A.1`–`A.6`, through the constructive `log₂(m) ↔ trig(nπ)` incommensurability and projection-to-uncertainty bridge.
+- **Stratum 1 (`QB.1`, `D/T.QB.1.1`):** The single dimensionless action calibration `h_Q = 2 ln 3` enters **explicitly at Stratum 1** (`D/T.QB.1.1`), never in `A.1`–`A.6`, through the constructive `log₂(m) ↔ trig(nπ)` incommensurability and projection-to-uncertainty bridge.
 
 ---
 
 ## Assumed Surface (4 Items)
 
-1. Lean 4.36 kernel (`Init` only; zero Mathlib, zero `Classical.choice`, zero `sorryAx`).
-2. `{propext, Quot.sound}` footprint ceiling on approved arithmetic/decision tiers (Stratum-0 `A.1`–`T.BT.1.2` carry empty `[]` footprints).
-3. The six canonical Stratum-0 axioms `A.1`–`A.6` ([docs/AXIOM_SPEC.md](docs/AXIOM_SPEC.md)).
-4. Standard integer/rational arithmetic verified independently by Julia/Nemo/FLINT (`compute/src/VerifyAll.jl`).
+1. **Axioms & single calibration:** `A.1–A.6` (`Axioms_Spec.lean`, Stratum 0, zero calibration) + the single dimensionless action calibration `h_Q = 2 ln 3` introduced at Stratum 1 (`D/T.QB.1.1`).
+2. **Pure naming** of derived mathematical structures.
+3. **Standard mathematics** cited by author, journal, year, and DOI in [docs/STANDARD_MATH_REFS.md](docs/STANDARD_MATH_REFS.md).
+4. **External empirical benchmarks** (CODATA, PDG, NuFIT, AME, NIST) tagged strictly for comparison, never imported as proof premises.
+
+### Verification Trust Surface
+- Lean 4.36 kernel (`Init` only; zero Mathlib, zero `Classical.choice`, zero `sorryAx`).
+- `{propext, Quot.sound}` footprint ceiling on approved arithmetic/decision tiers (Stratum-0 `A.1`–`T.BT.1.2` carry empty `[]` footprints).
+- Independent exact integer/rational verification via Julia 1.13 / Nemo / FLINT (`compute/src/VerifyAll.jl`).
 
 ---
 
