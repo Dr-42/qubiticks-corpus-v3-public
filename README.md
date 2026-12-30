@@ -121,3 +121,8 @@ If `Nemo`, `JSON3`, and `AbstractAlgebra` are installed in `$JULIA_DEPOT_PATH/pa
 - `tools/` — Public verification, card-checking, search, and spec-locking utilities
 - `SEALING_REPORT.md` — Verification & sealing summary
 - `CHANGELOG.md`, `CITATION.cff` — Release lineage and citation metadata
+
+### Publication Details
+
+Avaialable as a public dataset on Zenodo with DOI: 10.5281/zenodo.25805356
+
