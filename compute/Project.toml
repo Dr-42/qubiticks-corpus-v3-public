@@ -1,0 +1,13 @@
+# compute/Project.toml — Julia workspace for the Qubiticks v3 verification scripts.
+#
+# The host provides the preinstalled Oscar stack (Julia with Oscar, JSON3, CSV,
+# DataFrames, ...) via JULIA_LOAD_PATH (stacked environment). Run the checks
+# straight from the repository root:
+#
+#     julia compute/src/VerifyEra0.jl
+#
+# no activation of this file is required. This file only names the workspace.
+
+name = "QubiticksCompute"
+uuid = "c3f60cb2-8b2f-4f6e-9f0e-0f0e5c9b3a71"
+version = "0.1.0"

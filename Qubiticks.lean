@@ -1,0 +1,167 @@
+/-
+Qubiticks v3 — Era 0 root module.
+
+Era 0 (Bitic) is Init-only: no Mathlib. Each tier splits into *_Spec.lean
+(statements, locked by spec.sha256), *_Proofs.lean (proofs only) and
+*_Witness.lean (finite consistency models + behavioral checks).
+-/
+import Qubiticks.Era0.Strata0_Bitic.Axioms_Spec
+import Qubiticks.Era0.Strata0_Bitic.Axioms_Witness
+import Qubiticks.Era0.Strata0_Bitic.BT0_Ledger_Spec
+import Qubiticks.Era0.Strata0_Bitic.BT0_Ledger_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT1_Capacity_Spec
+import Qubiticks.Era0.Strata0_Bitic.BT1_Capacity_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT1b_Flows_Spec
+import Qubiticks.Era0.Strata0_Bitic.BT1b_Flows_Witness
+import Qubiticks.Era0.Strata0_Bitic.BT1b_Flows_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT2_Continuum_Spec
+import Qubiticks.Era0.Strata0_Bitic.BT2_Witness
+import Qubiticks.Era0.Strata0_Bitic.BT2_Continuum_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Transcendental_Spec
+import Qubiticks.Era0.Strata0_Bitic.BT3b_Lift_Spec
+import Qubiticks.Era0.Strata0_Bitic.BT3b_Lift_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3b_Ext_Bits
+import Qubiticks.Era0.Strata0_Bitic.BT3b_Ext_Antimult
+import Qubiticks.Era0.Strata0_Bitic.BT3b_Ext_Span
+import Qubiticks.Era0.Strata0_Bitic.BT3b_Ext_Twirl_Close
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Transcendental_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Trig_Lip_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Trig_LipUncond_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Trig_Located_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Trig_SinLip_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Trig_Uncond2_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Trig_UnitCircle_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Trig_UnitCircleUncond_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_Pi_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3a_PiCut_Proofs
+import Qubiticks.Era0.Strata0_Bitic.BT3_Witness
+import Qubiticks.Era0.Strata1_Qubitic.QB0_Algebra_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB0_Witness
+import Qubiticks.Era0.Strata1_Qubitic.QB1_Metric_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB1_Witness
+import Qubiticks.Era0.Strata1_Qubitic.QB2_Entropy_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB1_Seal_Spec
+import Qubiticks.Era0.Strata1_Qubitic.QB1_Seal_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB2_Seal_Spec
+import Qubiticks.Era0.Strata1_Qubitic.QB2_Seal_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB2_Witness
+import Qubiticks.Core.RingKit
+import Qubiticks.Era1.Strata2_Bosonic.BO0_Gauge_Spec
+import Qubiticks.Era1.Strata2_Bosonic.BO0_Gauge_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO0_Color_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO0_Inv_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO0_Witness
+import Qubiticks.Era1.Strata2_Bosonic.BO1_Vacuum_Spec
+import Qubiticks.Era1.Strata2_Bosonic.BO1_Vacuum_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO1_Witness
+import Qubiticks.Era1.Strata2_Bosonic.BO2_Carrier_Spec
+import Qubiticks.Era1.Strata2_Bosonic.BO2_Carrier_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO2_Witness
+import Qubiticks.Era1.Strata3_Leptonic.LP0_Radar_Spec
+import Qubiticks.Era1.Strata3_Leptonic.LP0_Radar_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP0_Witness
+import Qubiticks.Era1.Strata3_Leptonic.LP1_Chirality_Spec
+import Qubiticks.Era1.Strata3_Leptonic.LP1_Chirality_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP1_Witness
+import Qubiticks.Era1.Strata3_Leptonic.LP2_Koide_Spec
+import Qubiticks.Era1.Strata3_Leptonic.LP2_Koide_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP2_Witness
+import Qubiticks.Era1.Strata4_Hadronic.HD0_Quark_Spec
+import Qubiticks.Era1.Strata4_Hadronic.HD0_Quark_Proofs
+import Qubiticks.Era1.Strata4_Hadronic.HD0_Witness
+import Qubiticks.Era0.Strata1_Qubitic.QB0_JanusCore_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB0_PartialTrace_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB1_RatSquare_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB1_CutSqrt_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB1_CutOrder_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB1_TickField_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO3_StrongAlgebra_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO4_CarrierSpectra_Proofs
+import Qubiticks.Era1.Strata4_Hadronic.HD2_FermionIdentities_Proofs
+import Qubiticks.Era1.Strata4_Hadronic.HD1_Shell_Spec
+import Qubiticks.Era1.Strata4_Hadronic.HD1_Shell_Proofs
+import Qubiticks.Era2.Strata6_Isotopic.IT1_RadarBedrock_Proofs
+import Qubiticks.Era2.Strata6_Isotopic.IT2_ZigzagClosure_Proofs
+import Qubiticks.Era2.Strata5_Atomic.AT1_BivectorDirac_Proofs
+import Qubiticks.Era2.Strata5_Atomic.AT2_TwirlStatistics_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB2_SpacetimeLadder_Proofs
+import Qubiticks.Era2.Strata6_Isotopic.IT3_AbsoluteRelativity_Proofs
+import Qubiticks.Era2.Strata5_Atomic.AT3_V1Remainder_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB1_CayleyBeltrami_Proofs
+import Qubiticks.Era1.Strata4_Hadronic.HD3_BaryonCombinatorics_Proofs
+import Qubiticks.Era2.Strata6_Isotopic.IT4_NucleonFlux_Proofs
+import Qubiticks.Era2.Strata5_Atomic.AT4_NuclearShellTower_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO5_SeamUnitarity_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP3_ProjectionTripod_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP4_StoneReadoutClosure_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP4b_CutCeilings_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP5_NeutrinoTwirlAndNucleonEdges_Proofs
+
+import Qubiticks.Era1.Strata3_Leptonic.LP6_FlavorSeesawAndOrientationA_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP7_SU3FlavorGeometryAndNeutrinoCert_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP8_QuarkSoupProjectionAndOrientationA_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP9_GivensVirtualPoleAndCKMClosure_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP10_NeutrinoTerminusAndOscillationClosure_Proofs
+import Qubiticks.Era1.Strata3_Leptonic.LP11_QuarkSoupBridgeAndCKMMarkov_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB3_CartanClosureAndVacuumDrop_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB4_ThreeQubitChannelProjection_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO6_LuminousCarrierAndRelativisticEM_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO7_CarrierGraphAndRadiativeOptima_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO7b_BraggAndSymbolicFaraday_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO8_UniversalFaraday_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB5_ShannonAsymmetryAndBuchdahl_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO9_CoreRotationAndPoleAdjoint_Proofs
+import Qubiticks.Era2.Strata6_Isotopic.IT5_AbsoluteRelativityDirac_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB6_KerrErgoregionAndDecayShares_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO10_LieSheetAndOpenRadar_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB7_LorentzRapidityAndMagicTower_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO11_LorentzHelixAndCarrierResolvents_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB8_UnifiedRungRotation_Proofs
+import Qubiticks.Era1.Strata4_Hadronic.HD4_QuarkFloorAndGoldstone_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB9_DesublimationFrontAndKerrFlow_Proofs
+import Qubiticks.Era2.Strata6_Isotopic.IT6_DiracDesublimationFront_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO12_PairCarrierLockAndDustUniqueness_Proofs
+import Qubiticks.Era2.Strata7_Molecular.MO1_ParaH2MetricReader_Proofs
+
+import Qubiticks.Era0.Strata1_Qubitic.QB10_OrthogonalJanusWindAndTunneling_Proofs
+
+import Qubiticks.Era1.Strata2_Bosonic.BO13_PhotonKineticSchurAndARCarrier_Proofs
+
+import Qubiticks.Era1.Strata2_Bosonic.BO14_FiniteFeynmanCutoffAndPersistenceCycle_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO15_PhotonDressingAndBosonMassBridge_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO16_StoneCayleyAndDarkBorderUVLock_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO17_ChiralCarrierAndElectroweakLadder_Proofs
+import Qubiticks.Era1.Strata2_Bosonic.BO18_FullCarrierFiltrationAndProjectionMass_Proofs
+
+import Qubiticks.Era0.Strata1_Qubitic.QB11_ARFlybyAndRelativeNegentropy_Proofs
+
+import Qubiticks.Era2.Strata5_Atomic.AT5_HeliumScreeningAndCusp_Proofs
+
+import Qubiticks.Era2.Strata5_Atomic.AT6_PeriodicTableAndARSupraliminalWall_Proofs
+import Qubiticks.Era2.Strata5_Atomic.AT7_PauliExclusionAndAtomicLapseBridge_Proofs
+
+import Qubiticks.Era2.Strata6_Isotopic.IT7_MultiQuarkSimplexAndClusters_Proofs
+
+import Qubiticks.Era2.Strata6_Isotopic.IT8_TwoReadMetrologyAndHorizonPath_Proofs
+
+import Qubiticks.Era2.Strata7_Molecular.MO2_ParaH2TwoCenterSinglet_Proofs
+
+import Qubiticks.Era0.Strata1_Qubitic.QB12_FourDPolytopesAndKerrHolonomy_Proofs
+
+import Qubiticks.Era0.Strata1_Qubitic.QB13_ConstructiveTrigAndKoideCutClosure_Proofs
+
+import Qubiticks.Era0.Strata1_Qubitic.QB14_HighPrecisionCertificates_Proofs
+
+import Qubiticks.Era0.Strata1_Qubitic.QB15_UnifiedMetricKerrAndCoreDuality_Proofs
+import Qubiticks.Era0.Strata1_Qubitic.QB16_DedekindCutPrecisionClosure_Proofs
+
+import Qubiticks.Era2.Strata6_Isotopic.IT9_NuclearStabilityAndDecayChains_Proofs
+
+import Qubiticks.Era2.Strata7_Molecular.MO3_MolecularOrbitalAndCoordination_Proofs
+import Qubiticks.Era2.Strata7_Molecular.MO4_NativeCorpusElectronH2_Proofs
+
+import Qubiticks.Era2.Strata6_Isotopic.IT10_UnifiedNuclearBindingClosure_Proofs
+
+import Qubiticks.Era2.Strata6_Isotopic.IT11_SuperheavyIslandAndHorizonCollision_Proofs
+import Qubiticks.Era2.Strata6_Isotopic.IT12_DiscreteWeizsackerFromQB2_Proofs
+import Qubiticks.Era2.Strata6_Isotopic.IT13_TopologicalPlatonicNuclearBinding_Proofs

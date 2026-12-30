@@ -1,0 +1,23 @@
+name = "Qubiticks"
+version = "0.1.0"
+description = "Qubiticks v3 — Era 0 formal corpus (Init-only, no Mathlib yet)"
+defaultTargets = ["Qubiticks"]
+
+[[lean_lib]]
+name = "Qubiticks"
+
+[[lean_lib]]
+name = "Challenge_Era0"
+srcDir = "checkpoints"
+
+# The kernel extractor as a Lake executable.  The dump itself runs while this
+# module is elaborated (its run_cmd block writes build/verified_blocks.json), so
+# `lake build Qubiticks.Tools.DumpBlocks` regenerates the ledger; the executable
+# then audits it: it reports the census and fails if the ledger is missing or
+# older than any source under Qubiticks/.
+[[lean_exe]]
+name = "dump_blocks"
+root = "Qubiticks.Tools.DumpBlocks"
+# the extractor loads the corpus .olean files at runtime, so the executable needs
+# interpreter support
+supportInterpreter = true

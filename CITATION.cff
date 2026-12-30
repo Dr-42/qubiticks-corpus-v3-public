@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this corpus or monograph, please cite it using these metadata."
+title: "Qubiticks Corpus v3.0.0"
+version: 3.0.0
+date-released: 2026-12-30
+doi: 10.5281/zenodo.23266000
+url: "https://doi.org/10.5281/zenodo.23266000"
+authors:
+  - family-names: Roy
+    given-names: Spandan
+license:
+  - CC-BY-4.0
+  - BSD-2-Clause
+abstract: >-
+  Formal Lean 4.36 (Init-only, zero Mathlib) corpus and 18 exact Nemo/FLINT
+  Julia verifiers spanning 8 strata (BT -> MO): 533 blocks, 3,628 exported
+  declarations, and 94 SHA-256 locked specifications. Built on the nested
+  ontological premise ⟨q(u(b(i(t|t)i)c)k)s⟩ with pure 1-bit capacity in A.2
+  (zero calibration in Stratum 0) and h_Q = 2 ln 3 introduced explicitly at
+  Stratum 1 (D/T.QB.1.1).
